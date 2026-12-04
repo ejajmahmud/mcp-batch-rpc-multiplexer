@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-batch-rpc-multiplexer"
+version = "0.1.0"
+description = "Validates, deduplicates, and splits JSON-RPC 2.0 batch envelopes for MCP transports with ID uniqueness, timeout budgets, and response correlation"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcp-batch-rpc-multiplexer = "mcp_batch_rpc_multiplexer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_batch_rpc_multiplexer*"]
